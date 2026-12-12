@@ -1,0 +1,11 @@
+Model Information:
+* title:	Low_poly Small_town
+* source:	https://sketchfab.com/3d-models/low-poly-small-town-6ef5610e72ef4ee1ba2a8ade74050a04
+* author:	Riyan (https://sketchfab.com/ImperialEel5363Riyan)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Low_poly Small_town" (https://sketchfab.com/3d-models/low-poly-small-town-6ef5610e72ef4ee1ba2a8ade74050a04) by Riyan (https://sketchfab.com/ImperialEel5363Riyan) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,11 @@
+* text=auto
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.bin binary
+*.lib binary
+*.png binary
+*.jpg binary
+*.tga binary
+*.dds binary
+*.msh binary
+*.anm binary

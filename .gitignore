@@ -1,0 +1,24 @@
+.vs/
+*.user
+*.suo
+*.ipch
+*.VC.db
+*.vsidx
+*.old
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.log
+*.FileListAbsolute.txt
+/bin/
+/build/
+/x64/
+/Debug/
+/Release/
+/Third Party/SOIL/SLN/x64/
+/Third Party/SOIL/Win32/
+*.docx
+*.zip
+.DS_Store
+Thumbs.db

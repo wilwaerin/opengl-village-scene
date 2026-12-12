@@ -1,0 +1,12 @@
+0: House01
+1: House02
+2: House03
+3: Barn01
+4: Barn03
+5: Barrack01
+6: Barrack02
+7: Barrack03
+8: Barrack04
+
+All models: Y up, base Y=0, maximum X/Z dimension=9. Front is +Z; Barrack02 has no clear door. Uniformly scale in renderer.
+Place this Buildings folder inside the project GLTF folder. Load ../GLTF/Buildings/rural.gltf. No loader/shader change required for this diffuse-only adaptation.
