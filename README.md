@@ -1,8 +1,14 @@
 # OpenGL Village Scene
 
-A real-time coastal village built in C++20 and GLSL for Newcastle University's Advanced Graphics for Games module (CSC8502). Follow the camera tour through the village or switch to free flight to inspect the lighting, animated characters and terrain.
+**[Watch the 2:34 demo on YouTube](https://www.youtube.com/watch?v=O5NqyomTqZk)** · [Rendering](#rendering-and-simulation) · [Build](#build-and-run) · [Controls](#controls)
 
-![Village at sunset, surrounded by water](docs/screenshots/image4.jpg)
+[![Watch the camera tour of the coastal village at sunset](docs/screenshots/image4.jpg)](https://www.youtube.com/watch?v=O5NqyomTqZk)
+
+A real-time coastal village rendered in **C++20, OpenGL and GLSL**. The camera follows a scripted route around the village. Press **T** to take control and explore at ground level.
+
+## How the camera moves
+
+The tour interpolates the camera position and its look-at target along separate Catmull–Rom splines. This lets the camera turn towards a landmark while continuing along its route. In free flight, the same scene can be inspected with the mouse and keyboard.
 
 | Village square | Farmhouse |
 | --- | --- |
@@ -23,7 +29,7 @@ A real-time coastal village built in C++20 and GLSL for Newcastle University's A
 1. On Windows, install Visual Studio 2022 with Desktop development with C++, MSVC v143 and a Windows SDK. Use an OpenGL 4.0 or newer graphics driver supporting GLSL 4.00.
 2. Open [CSC8502_Coursework.sln](CSC8502_Coursework.sln) and choose **Release | x64**. The solution builds the nclgl project alongside Coursework.
 3. Right-click **Coursework** and select **Set as Startup Project**. Build the solution and run with **Ctrl+F5**.
-4. The application requests a 2560 × 1440 window in [main.cpp](Coursework/main.cpp). Adjust the dimensions there if needed.
+4. The application requests a 2560 × 1440 full-screen display mode in [main.cpp](Coursework/main.cpp). Adjust the dimensions there if needed.
 
 If assets do not load, check that **Coursework → Properties → Debugging → Working Directory** is set to `$(ProjectDir)`. When starting the executable outside Visual Studio, use the `Coursework` directory as the working directory. Keep the sibling asset folders in their original locations.
 
@@ -39,12 +45,12 @@ If assets do not load, check that **Coursework → Properties → Debugging → 
 | F7 / F8 / F9 | Toggle colour correction / bloom / lamps |
 | Esc | Exit |
 
-## Credits and access
+## Project credits
 
-Private coursework archive. The application in `Coursework/` builds on Newcastle University's `nclgl` framework and includes third-party code and assets. The screenshots come from the project report.
+**Berkay Mustafaoğlu** · MSc Computer Game Engineering, Newcastle University · CSC8502
+
+The village application and shaders are in [Coursework](Coursework/) and [Shaders](Shaders/). The project builds on Newcastle University's [nclgl](nclgl/) teaching framework. Third-party code and assets retain their respective rights and licences.
 
 - [Low_poly Small_town by Riyan](GLTF/Buildings/license.txt), CC BY 4.0. See the [adaptation notes](GLTF/Buildings/MODIFICATIONS.txt).
 - [Generic passenger car pack by Comrade1280](GLTF/Cars/license.txt), CC BY 4.0.
 - [GLTF loader dependencies](nclgl/Extra/) and [support libraries](Third%20Party/).
-
-Keep this copy private. Before publishing any material, confirm coursework permissions and asset redistribution rights. The asset credits above do not establish rights for every bundled file.
